@@ -32,7 +32,7 @@ keyingi bo'limda bunday o'ziga xos xususiyatlari haqida ko'rib chiqamiz.
 nom kelib chiqishi:
          Python asoschisi, Gvido van Rossum, hayvonlarni uzun tanasi bilan bug'ib o'ldiragan ilonlarni yaxshi ko'rgani uchun emas, balki "Monti Paytonning uchar sirki" deb nomalangan BBC shousiga atab qo'ygan :)
 
-$ ## Python ni o'ziga xos xususiyatlari
+## Python ni o'ziga xos xususiyatlari
 
 ### Oddiy
 
