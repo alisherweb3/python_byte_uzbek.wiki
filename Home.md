@@ -6,7 +6,7 @@ Bu python dasturlash tiliga oid erkin kitob. Bu kitob sizga Python tilini o'rgan
 
 # Biroz tarix
 
-Birinchi marta man pythonga "Diamond" degan dasturimga dasturchi yozish kerak bo'lganda qiziqanman. Man o'shanda Qt kutubxondasiga Python yoki Perl ni tanlashimga to'g'ri kelgan. Man internetga bunga oid ma'lumot qidirishni boshladim va mashhur va hurmatli xaker Erik Reymond ni [maqolasiga](http://pythonology.org/success&story=esr) duch keldim. Unda aytilishicha PyQt, Perl-Qt dan yaxshiroq ekanligini bilib oldim va Python ni tanladim.
+Birinchi marta man pythonga "Diamond" degan dasturimga dastur yozish kerak bo'lganda qiziqanman. Man o'shanda Qt kutubxondasiga Python yoki Perl ni tanlashimga to'g'ri kelgan. Man internetga bunga oid ma'lumot qidirishni boshladim va mashhur va hurmatli xaker Erik Reymond ni [maqolasiga](http://pythonology.org/success&story=esr) duch keldim. Unda aytilishicha PyQt, Perl-Qt dan yaxshiroq ekanligini bilib oldim va Python ni tanladim.
 
 Bundan keyin Pythonga oid kitob qidirishni boshladim. va topmadim! 
 Shuning uchun Pythonga asoslanga texnik hujjatni(technical documentation) bilan kifoyalanib qoldim. Lekin u juda qisqa va to'liq emas edi. Bu hujjat manga nimalarnidir berdi, lekin baribir bu menga kifoya bo'lmadi.
@@ -20,7 +20,7 @@ Yarim yildan keyin esa Pythonni eng so'nggi versiyasi Red Hat Linux 9.0 ni yukla
 "Hayotdagi muvafaqiyat bu - talant va imkoniyat emas, balki diqqat-e'tibor va intilishdan  kelib chiqadi" - C.W.Wendte
 
 
-# Muqaddima'
+# 1. Muqaddima'
 
 Python bu - juda ham noyob bo'lgan dasturlash tillaridan biridir. Bu til juda ham kuchli va shu bilan birga juda ham oddiy. Siz kelajakda qo'yiladigan topshiriqlarni juda ham oson yechish sizni hayratlantiradi. 
 
@@ -69,7 +69,7 @@ Python - oddiy va minimalistik  til.
 
 
 
-# O'rnatish ( Установка )
+# 2. O'rnatish ( Установка )
 
 ## 2.1 GNU/Linux va BSD ni o'rnatish
 
@@ -87,7 +87,7 @@ https://www.python.org/download/ ga kiring va eng oxirgi versiyasini yuklab olin
 
 
 
-# Birinchi qadamlar
+# 3. Birinchi qadamlar
 
 ## 3.1 command line interpretator ni ishlatish
 
@@ -96,36 +96,36 @@ https://www.python.org/download/ ga kiring va eng oxirgi versiyasini yuklab olin
 ##
 
 
-# Asoslar
+# 4. Asoslar
 
 
-# Operator va Ifodalar
+# 5. Operator va Ifodalar
 
-# Buyruqlar oqimi (command flow)
+# 6. Buyruqlar oqimi (command flow)
 
-# Funksiyalar
+# 7. Funksiyalar
 
-# Modullar
+# 8. Modullar
 
-# Ma'lumomotlar tuzulishi (Data Structure)
+# 9. Ma'lumomotlar tuzulishi (Data Structure)
 
-# Muammolarni hal qilish (problem solving) -- (решения задач)
+# 10. Muammolarni hal qilish (problem solving) -- (решения задач)
 
-# Obyektga yo'naltirilgan dasturlash (object oriented programming)
+# 11. Obyektga yo'naltirilgan dasturlash (object oriented programming)
 
-# Kirish-chiqish (input-output)
+# 12. Kirish-chiqish (input-output)
 
-# Istisnolar (exceptions)
+# 13. Istisnolar (exceptions)
 
-# Standart kutubxonalar (standart library)
+# 14. Standart kutubxonalar (standart library)
 
-# Qo'shimcha
+# 15. Qo'shimcha
 
-# Keyin nima 
+# 16. Keyin nima 
 
-# FLOSS App
+# 17. FLOSS App
 
-# Kitob haqida
+# 18. Kitob haqida
 
 
 
