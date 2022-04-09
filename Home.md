@@ -22,7 +22,21 @@ Yarim yildan keyin esa Pythonni eng so'nggi versiyasi Red Hat Linux 9.0 ni yukla
 
 # muqaddima'
 
-Python bu - 
+Python bu - juda ham noyob bo'lgan dasturlash tillaridan biridir. Bu til juda ham kuchli va shu bilan birga juda ham oddiy. Siz kelajakda qo'yiladigan topshiriqlarni juda ham oson yechish sizni hayratlantiradi. 
+
+Python o'zi haqida ofisialniy bunday deydi:
+       Python bu - o'rganilishi oson bo'lgan kuchli tildir. U o'zini samarali yuqori darajali ma'lumotlar tuzulishiga ega bo'lib, juda ham oddiy dasturlashga mo'ljallangan.  Uning elegant sintaksisi va dinamik tiplarga ajratishi, uni ko'plab platformalar uchun apps)(prilojeniya) yaratishida ideal tillardan biri deb  aytish mumkin. 
+
+keyingi bo'limda bunday o'ziga xos xususiyatlari haqida ko'rib chiqamiz.
+
+nom kelib chiqishi:
+         Python asoschisi, Gvido van Rossum, hayvonlarni uzun tanasi bilan bug'ib o'ldiragan ilonlarni yaxshi ko'rgani uchun emas, balki "Monti Paytonning uchar sirki" deb nomalangan BBC shousiga atab qo'ygan :)
+
+$ ## Python ni o'ziga xos xususiyatlari
+
+### Oddiy
+
+
 
 
 
