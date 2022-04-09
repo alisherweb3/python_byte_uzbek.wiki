@@ -2,7 +2,7 @@
 
 Bu python dasturlash tiliga oid erkin kitob. Bu kitob sizga Python tilini o'rganish uchun yaxshi qo'llanmadir. Agar sizning bilimingiz, kompyuterda faylni qanday qilib saqlab(сохранить) qolishdan o'tmasa, bu kitob aynan siz uchun. 
 
-### biz bu kitobda python 3 ni ko'rib chiqamiz.
+### Biz bu kitobda python 3 ni ko'rib chiqamiz.
 
 # Biroz tarix
 
@@ -20,7 +20,7 @@ Yarim yildan keyin esa Pythonni eng so'nggi versiyasi Red Hat Linux 9.0 ni yukla
 "Hayotdagi muvafaqiyat bu - talant va imkoniyat emas, balki diqqat-e'tibor va intilishdan  kelib chiqadi" - C.W.Wendte
 
 
-# muqaddima'
+# Muqaddima'
 
 Python bu - juda ham noyob bo'lgan dasturlash tillaridan biridir. Bu til juda ham kuchli va shu bilan birga juda ham oddiy. Siz kelajakda qo'yiladigan topshiriqlarni juda ham oson yechish sizni hayratlantiradi. 
 
@@ -32,10 +32,100 @@ keyingi bo'limda bunday o'ziga xos xususiyatlari haqida ko'rib chiqamiz.
 nom kelib chiqishi:
          Python asoschisi, Gvido van Rossum, hayvonlarni uzun tanasi bilan bug'ib o'ldiragan ilonlarni yaxshi ko'rgani uchun emas, balki "Monti Paytonning uchar sirki" deb nomalangan BBC shousiga atab qo'ygan :)
 
-## Python ni o'ziga xos xususiyatlari
+"Monty Python's Flying Circus"
 
-### Oddiy
+## 1.1 Python ni o'ziga xos xususiyatlari
 
+### 1.1.1 Oddiy
+
+Python - oddiy va minimalistik  til.
+
+### 1.1.2 O'rganishga oson
+
+### 1.1.3 Erkin va ochiq
+
+### 1.1.4 Yuqori darajali til
+
+### 1.1.5 Port qilib bo'ladigan (boshqa platformalarga o'tkazish mumkin)
+
+### 1.1.6 Interpretatsiya qiladigan
+
+### 1.1.7 Obyektga yo'naltirilgan
+
+### 1.1.8 Kengaytiriladigan
+
+### 1.1.9 O'rnatiladigan
+
+### 1.1.10 Keng kutubxonalar
+
+
+## 1.2 Python 2 va 3
+
+
+## 1.3 Dasturchilar bu haqda nima deydi
+
+
+
+
+
+
+# O'rnatish ( Установка )
+
+## 2.1 GNU/Linux va BSD ni o'rnatish
+
+## 2.2 Windows da o'rnatish
+
+https://www.python.org/download/ ga kiring va eng oxirgi versiyasini yuklab oling. 
+
+### 2.2.1 DOS da command line
+
+### 2.2.2 Windows da pythonni command line ni ishga tushurish
+
+## 2.3 Mac OS X foydalanuvchilari uchun
+
+## 2.4 Xulosa
+
+
+
+# Birinchi qadamlar
+
+## 3.1 command line interpretator ni ishlatish
+
+## 3.2 Muharrir ni tanlash
+
+##
+
+
+# Asoslar
+
+
+# Operator va Ifodalar
+
+# Buyruqlar oqimi (command flow)
+
+# Funksiyalar
+
+# Modullar
+
+# Ma'lumomotlar tuzulishi (Data Structure)
+
+# Muammolarni hal qilish (problem solving) -- (решения задач)
+
+# Obyektga yo'naltirilgan dasturlash (object oriented programming)
+
+# Kirish-chiqish (input-output)
+
+# Istisnolar (exceptions)
+
+# Standart kutubxonalar (standart library)
+
+# Qo'shimcha
+
+# Keyin nima 
+
+# FLOSS App
+
+# Kitob haqida
 
 
 
