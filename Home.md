@@ -145,7 +145,7 @@ Masalan: print('Hello world") # print -- bu funksiya
 
 yoki
 
-  # print -- bu funksiya
+  //# print -- bu funksiya
   print('hello world')
  
 ## 4.2 Adabiy konstantalar
