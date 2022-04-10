@@ -98,6 +98,68 @@ https://www.python.org/download/ ga kiring va eng oxirgi versiyasini yuklab olin
 
 # 4. Asoslar
 
+keling pythonda oddiy "hello world" dasturini yozishga harakat qilamiz. Bu sizga dasturni yozish, saqlash va ishlatishni o'rgatadi.
+
+Dasturni ishlatishni 2 xil yo'li bo'lib, interpretatorda interaktiv taklif qilish va kodni faylini yuklash orqali bajarish mumkin. Hozir biz ikkala uslubdan ham foydalanishni ko'rsatamiz.
+
+## 4.1 Interpretatorni buyruqlar chizig'idan (command line) foydalanish
+
+Terminalni oching (*o'rnatish bo'limida ko'rsatilganidek) va python interpretatorini ishga tushiring, python3 buyrug'ini tering va Enter ni bosing.
+
+Windows foydalanuchilari interpretatorni windowsni o'zidagi command line da ishlatishlari mumkin. Windowsda command line ni ochish uchun, "Пуск" tugmasini bosing va "Выполнить" ga kirib, cmd deb yozing va Enter ni bosing; endi siz DOS da python bilan ishlashni boshlashingiz mumkin. 
+
+Endi esa IDLE ga kiring, undan keyin "Пуск" -> "Программы" -> "Python 3.0" -> "IDLE" (Python GUI)
+
+python3 ishga tushishi bilan siz qator boshida >>> mana buni ko'rishingiz kerak >>>. bu python interpretatorini command line deb ataladi.
+
+Aynan shu yerda print('Hello World') deb yozing va Enter ni bosing, natijada "Hello World" so'zi paydo bo'lishi kerak.
+
+Agar siz Mac OS X ni ishlatsangiz, pythonni versiyasi boshqa bo'lishi mumkin, lekin >>> mana bundan keyin hammasi barcha operatsion tizimlarda bir xil.
+
+$ python3
+
+## 4.2 
+
+## 4.3 dastur fayllaridan foydalanish
+
+Keling, endi dasturlashga qaytsak, har bir tilni o'rganayotgan paytda "salom dunyo" deb boshlanuvchi buyruq berish an'ana paydo bo'lgan. 
+
+dasturingizni helloworld.py deb saqlab qo'ying.
+
+Agar siz Komodo Edit dan foydalansangiz.
+
+
+### 4.3.1 Pythonga bo'ysunuvchi dasturlar.
+
+#!/usr/bin/env python3
+
+
+
+# 4. Asoslar
+
+## 4.1 Izohlar
+
+pythonda izoh (comment) qolditrish uchun, # tugmasini qo'yish kifoya
+
+Masalan: print('Hello world") # print -- bu funksiya
+
+yoki
+
+  # print -- bu funksiya
+  print('hello world')
+ 
+## 4.2 Adabiy konstantalar
+
+
+## 4.3 Raqamlar
+
+
+## 4.4 Qatorlar
+
+
+
+
+
 
 # 5. Operator va Ifodalar
 
